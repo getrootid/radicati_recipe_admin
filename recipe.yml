@@ -16,15 +16,7 @@ config:
   import:
     admin_toolbar: "*"
     admin_toolbar_tools: "*"
-    gin:
-      - gin.settings
-      - block.block.gin_breadcrumbs
-      - block.block.gin_content
-      - block.block.gin_help
-      - block.block.gin_local_actions
-      - block.block.gin_messages
-      - block.block.gin_page_title
-      - block.block.gin_primary_local_tasks
+    gin: "*"
     gin_login: "*"
     gin_toolbar: "*"
     rename_admin_paths: "*"
@@ -39,18 +31,6 @@ config:
     system.theme:
       simple_config_update:
         admin: gin
-    block.block.gin_primary_local_tasks:
-      simple_config_update:
-        status: false
-    block.block.gin_admin:
-      simple_config_update:
-        status: false
-    block.block.gin_branding:
-      simple_config_update:
-        status: false
-    block.block.gin_tools:
-      simple_config_update:
-        status: false
     node.settings:
       simple_config_update:
         use_admin_theme: 1
