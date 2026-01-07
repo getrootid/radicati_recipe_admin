@@ -16,7 +16,6 @@ config:
   import:
     admin_toolbar: "*"
     admin_toolbar_tools: "*"
-    gin: "*"
     gin_login: "*"
     gin_toolbar: "*"
     rename_admin_paths: "*"
